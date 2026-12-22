@@ -47,7 +47,7 @@ pip install -r requirements.txt
 2. Run the script:
 
 ```bash
-python minimal-abundant-search.py
+python minimal_abundant_search.py
 ```
 
 3. Open the generated `inimal_Abundant.xlsx` file to explore the results.
