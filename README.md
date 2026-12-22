@@ -63,7 +63,3 @@ The generated Excel sheet (`Results`) includes:
 - **Exact abundancy ratio**: Exact fraction representation of σ(*n*)/*n*.
 - **Exact distance from 2**: Exact value of σ(*n*)/*n* − 2.
 - **Sort helper columns**: Columns formatted for sorting by numeric value, prime bases, exponents, and distance from 2.
-
-
-```bash
-pip install -r requirements.txt
